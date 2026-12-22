@@ -1,0 +1,37 @@
+{
+  "k": 12,
+  "n_ulasan": 393,
+  "tahun": 2025,
+  "funnel": [
+    [
+      "Data awal",
+      65543
+    ],
+    [
+      "Tahun 2025",
+      15742
+    ],
+    [
+      "Rating <= 3 & sentimen bukan positif",
+      427
+    ],
+    [
+      "Teks tidak kosong & tanpa duplikat",
+      420
+    ],
+    [
+      "Minimal 3 kata",
+      407
+    ]
+  ],
+  "coherence_nmf": 0.4270679960942094,
+  "coherence_lda": 0.34702360817266387,
+  "diversity": 0.875,
+  "jaccard_seed": 0.8535390535390535,
+  "galat_latih": 0.8848,
+  "galat_uji": 0.911,
+  "persen_ambigu": 12.977099236641221,
+  "thresh_conf": 0.4,
+  "akurasi_manual": null,
+  "ci_manual": null
+}
