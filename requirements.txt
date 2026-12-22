@@ -1,7 +1,9 @@
 streamlit
 pandas
 numpy
+scikit-learn
 matplotlib
+seaborn
 joblib
 Sastrawi
-scikit-learn==1.6.1
+wordcloud
